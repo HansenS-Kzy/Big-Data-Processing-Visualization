@@ -1,0 +1,1001 @@
+StudentID,StudentName,StudentRegion
+ST0001,Student1,New York
+ST0002,Student2,Washington
+ST0003,Student3,Florida
+ST0004,Student4,Washington
+ST0005,Student5,Washington
+ST0006,Student6,Texas
+ST0007,Student7,Florida
+ST0008,Student8,Florida
+ST0009,Student9,Florida
+ST0010,Student10,Washington
+ST0011,Student11,New York
+ST0012,Student12,Florida
+ST0013,Student13,Washington
+ST0014,Student14,Texas
+ST0015,Student15,New York
+ST0016,Student16,Texas
+ST0017,Student17,New York
+ST0018,Student18,Washington
+ST0019,Student19,California
+ST0020,Student20,New York
+ST0021,Student21,Texas
+ST0022,Student22,Washington
+ST0023,Student23,New York
+ST0024,Student24,California
+ST0025,Student25,California
+ST0026,Student26,Florida
+ST0027,Student27,Florida
+ST0028,Student28,Texas
+ST0029,Student29,New York
+ST0030,Student30,New York
+ST0031,Student31,Florida
+ST0032,Student32,New York
+ST0033,Student33,New York
+ST0034,Student34,California
+ST0035,Student35,Florida
+ST0036,Student36,Washington
+ST0037,Student37,Florida
+ST0038,Student38,Washington
+ST0039,Student39,California
+ST0040,Student40,Texas
+ST0041,Student41,New York
+ST0042,Student42,California
+ST0043,Student43,New York
+ST0044,Student44,Texas
+ST0045,Student45,Texas
+ST0046,Student46,California
+ST0047,Student47,Texas
+ST0048,Student48,Washington
+ST0049,Student49,Texas
+ST0050,Student50,New York
+ST0051,Student51,New York
+ST0052,Student52,New York
+ST0053,Student53,New York
+ST0054,Student54,Washington
+ST0055,Student55,Florida
+ST0056,Student56,California
+ST0057,Student57,New York
+ST0058,Student58,Texas
+ST0059,Student59,New York
+ST0060,Student60,Texas
+ST0061,Student61,Texas
+ST0062,Student62,New York
+ST0063,Student63,Washington
+ST0064,Student64,Texas
+ST0065,Student65,Texas
+ST0066,Student66,New York
+ST0067,Student67,Texas
+ST0068,Student68,Texas
+ST0069,Student69,New York
+ST0070,Student70,New York
+ST0071,Student71,California
+ST0072,Student72,Washington
+ST0073,Student73,Washington
+ST0074,Student74,Texas
+ST0075,Student75,Washington
+ST0076,Student76,Texas
+ST0077,Student77,California
+ST0078,Student78,New York
+ST0079,Student79,New York
+ST0080,Student80,New York
+ST0081,Student81,Washington
+ST0082,Student82,California
+ST0083,Student83,Washington
+ST0084,Student84,Washington
+ST0085,Student85,California
+ST0086,Student86,California
+ST0087,Student87,California
+ST0088,Student88,California
+ST0089,Student89,New York
+ST0090,Student90,Florida
+ST0091,Student91,Florida
+ST0092,Student92,California
+ST0093,Student93,Florida
+ST0094,Student94,Florida
+ST0095,Student95,California
+ST0096,Student96,Florida
+ST0097,Student97,Washington
+ST0098,Student98,Texas
+ST0099,Student99,Texas
+ST0100,Student100,California
+ST0101,Student101,New York
+ST0102,Student102,California
+ST0103,Student103,New York
+ST0104,Student104,Texas
+ST0105,Student105,California
+ST0106,Student106,Washington
+ST0107,Student107,Florida
+ST0108,Student108,New York
+ST0109,Student109,Florida
+ST0110,Student110,Florida
+ST0111,Student111,California
+ST0112,Student112,Florida
+ST0113,Student113,Washington
+ST0114,Student114,Florida
+ST0115,Student115,California
+ST0116,Student116,Washington
+ST0117,Student117,Texas
+ST0118,Student118,Florida
+ST0119,Student119,California
+ST0120,Student120,Texas
+ST0121,Student121,Texas
+ST0122,Student122,New York
+ST0123,Student123,Washington
+ST0124,Student124,Florida
+ST0125,Student125,California
+ST0126,Student126,New York
+ST0127,Student127,Washington
+ST0128,Student128,New York
+ST0129,Student129,Washington
+ST0130,Student130,Washington
+ST0131,Student131,Florida
+ST0132,Student132,Washington
+ST0133,Student133,New York
+ST0134,Student134,Washington
+ST0135,Student135,Florida
+ST0136,Student136,Florida
+ST0137,Student137,New York
+ST0138,Student138,Texas
+ST0139,Student139,Texas
+ST0140,Student140,Washington
+ST0141,Student141,California
+ST0142,Student142,Washington
+ST0143,Student143,New York
+ST0144,Student144,New York
+ST0145,Student145,New York
+ST0146,Student146,New York
+ST0147,Student147,New York
+ST0148,Student148,Florida
+ST0149,Student149,Texas
+ST0150,Student150,New York
+ST0151,Student151,California
+ST0152,Student152,California
+ST0153,Student153,California
+ST0154,Student154,California
+ST0155,Student155,Florida
+ST0156,Student156,California
+ST0157,Student157,New York
+ST0158,Student158,Washington
+ST0159,Student159,California
+ST0160,Student160,Florida
+ST0161,Student161,Florida
+ST0162,Student162,California
+ST0163,Student163,Washington
+ST0164,Student164,California
+ST0165,Student165,Florida
+ST0166,Student166,Texas
+ST0167,Student167,New York
+ST0168,Student168,Florida
+ST0169,Student169,California
+ST0170,Student170,New York
+ST0171,Student171,California
+ST0172,Student172,California
+ST0173,Student173,Texas
+ST0174,Student174,New York
+ST0175,Student175,New York
+ST0176,Student176,Texas
+ST0177,Student177,Florida
+ST0178,Student178,California
+ST0179,Student179,Washington
+ST0180,Student180,California
+ST0181,Student181,California
+ST0182,Student182,Florida
+ST0183,Student183,California
+ST0184,Student184,Texas
+ST0185,Student185,Texas
+ST0186,Student186,New York
+ST0187,Student187,Washington
+ST0188,Student188,California
+ST0189,Student189,California
+ST0190,Student190,Florida
+ST0191,Student191,Texas
+ST0192,Student192,Washington
+ST0193,Student193,New York
+ST0194,Student194,Texas
+ST0195,Student195,New York
+ST0196,Student196,Florida
+ST0197,Student197,Florida
+ST0198,Student198,California
+ST0199,Student199,Washington
+ST0200,Student200,New York
+ST0201,Student201,Texas
+ST0202,Student202,Florida
+ST0203,Student203,California
+ST0204,Student204,California
+ST0205,Student205,New York
+ST0206,Student206,Florida
+ST0207,Student207,Washington
+ST0208,Student208,Florida
+ST0209,Student209,New York
+ST0210,Student210,New York
+ST0211,Student211,Florida
+ST0212,Student212,New York
+ST0213,Student213,Florida
+ST0214,Student214,Texas
+ST0215,Student215,Florida
+ST0216,Student216,Florida
+ST0217,Student217,New York
+ST0218,Student218,New York
+ST0219,Student219,California
+ST0220,Student220,California
+ST0221,Student221,Texas
+ST0222,Student222,California
+ST0223,Student223,Florida
+ST0224,Student224,New York
+ST0225,Student225,California
+ST0226,Student226,California
+ST0227,Student227,Texas
+ST0228,Student228,Texas
+ST0229,Student229,Florida
+ST0230,Student230,New York
+ST0231,Student231,Texas
+ST0232,Student232,California
+ST0233,Student233,New York
+ST0234,Student234,New York
+ST0235,Student235,California
+ST0236,Student236,Texas
+ST0237,Student237,California
+ST0238,Student238,New York
+ST0239,Student239,Washington
+ST0240,Student240,Washington
+ST0241,Student241,Florida
+ST0242,Student242,California
+ST0243,Student243,California
+ST0244,Student244,Florida
+ST0245,Student245,Florida
+ST0246,Student246,Florida
+ST0247,Student247,New York
+ST0248,Student248,California
+ST0249,Student249,New York
+ST0250,Student250,Florida
+ST0251,Student251,California
+ST0252,Student252,New York
+ST0253,Student253,New York
+ST0254,Student254,Florida
+ST0255,Student255,California
+ST0256,Student256,Florida
+ST0257,Student257,California
+ST0258,Student258,Washington
+ST0259,Student259,Texas
+ST0260,Student260,Texas
+ST0261,Student261,Texas
+ST0262,Student262,Florida
+ST0263,Student263,Washington
+ST0264,Student264,California
+ST0265,Student265,New York
+ST0266,Student266,California
+ST0267,Student267,New York
+ST0268,Student268,California
+ST0269,Student269,Washington
+ST0270,Student270,New York
+ST0271,Student271,Florida
+ST0272,Student272,California
+ST0273,Student273,California
+ST0274,Student274,New York
+ST0275,Student275,Florida
+ST0276,Student276,Florida
+ST0277,Student277,Washington
+ST0278,Student278,Florida
+ST0279,Student279,Florida
+ST0280,Student280,Florida
+ST0281,Student281,Texas
+ST0282,Student282,Washington
+ST0283,Student283,California
+ST0284,Student284,New York
+ST0285,Student285,California
+ST0286,Student286,Washington
+ST0287,Student287,New York
+ST0288,Student288,Washington
+ST0289,Student289,Florida
+ST0290,Student290,New York
+ST0291,Student291,Florida
+ST0292,Student292,California
+ST0293,Student293,California
+ST0294,Student294,New York
+ST0295,Student295,New York
+ST0296,Student296,Washington
+ST0297,Student297,Washington
+ST0298,Student298,Florida
+ST0299,Student299,New York
+ST0300,Student300,California
+ST0301,Student301,Washington
+ST0302,Student302,Washington
+ST0303,Student303,California
+ST0304,Student304,Washington
+ST0305,Student305,Florida
+ST0306,Student306,New York
+ST0307,Student307,California
+ST0308,Student308,New York
+ST0309,Student309,Washington
+ST0310,Student310,Washington
+ST0311,Student311,California
+ST0312,Student312,Florida
+ST0313,Student313,Texas
+ST0314,Student314,California
+ST0315,Student315,Texas
+ST0316,Student316,Texas
+ST0317,Student317,Florida
+ST0318,Student318,Texas
+ST0319,Student319,Texas
+ST0320,Student320,Florida
+ST0321,Student321,Texas
+ST0322,Student322,Texas
+ST0323,Student323,Texas
+ST0324,Student324,California
+ST0325,Student325,California
+ST0326,Student326,California
+ST0327,Student327,Florida
+ST0328,Student328,Washington
+ST0329,Student329,Texas
+ST0330,Student330,Texas
+ST0331,Student331,Florida
+ST0332,Student332,Texas
+ST0333,Student333,California
+ST0334,Student334,Washington
+ST0335,Student335,New York
+ST0336,Student336,Texas
+ST0337,Student337,California
+ST0338,Student338,New York
+ST0339,Student339,Washington
+ST0340,Student340,New York
+ST0341,Student341,California
+ST0342,Student342,New York
+ST0343,Student343,Florida
+ST0344,Student344,New York
+ST0345,Student345,Texas
+ST0346,Student346,Texas
+ST0347,Student347,Florida
+ST0348,Student348,California
+ST0349,Student349,Texas
+ST0350,Student350,Washington
+ST0351,Student351,Texas
+ST0352,Student352,Texas
+ST0353,Student353,California
+ST0354,Student354,New York
+ST0355,Student355,Texas
+ST0356,Student356,Florida
+ST0357,Student357,New York
+ST0358,Student358,Washington
+ST0359,Student359,California
+ST0360,Student360,Washington
+ST0361,Student361,New York
+ST0362,Student362,New York
+ST0363,Student363,New York
+ST0364,Student364,Washington
+ST0365,Student365,New York
+ST0366,Student366,Washington
+ST0367,Student367,New York
+ST0368,Student368,Florida
+ST0369,Student369,New York
+ST0370,Student370,Washington
+ST0371,Student371,Texas
+ST0372,Student372,New York
+ST0373,Student373,Texas
+ST0374,Student374,Florida
+ST0375,Student375,California
+ST0376,Student376,Florida
+ST0377,Student377,New York
+ST0378,Student378,Texas
+ST0379,Student379,Texas
+ST0380,Student380,Washington
+ST0381,Student381,Texas
+ST0382,Student382,Washington
+ST0383,Student383,California
+ST0384,Student384,New York
+ST0385,Student385,Washington
+ST0386,Student386,California
+ST0387,Student387,Texas
+ST0388,Student388,Texas
+ST0389,Student389,California
+ST0390,Student390,Texas
+ST0391,Student391,California
+ST0392,Student392,Washington
+ST0393,Student393,Washington
+ST0394,Student394,California
+ST0395,Student395,Washington
+ST0396,Student396,Washington
+ST0397,Student397,Washington
+ST0398,Student398,Florida
+ST0399,Student399,New York
+ST0400,Student400,Texas
+ST0401,Student401,Florida
+ST0402,Student402,Washington
+ST0403,Student403,California
+ST0404,Student404,Washington
+ST0405,Student405,New York
+ST0406,Student406,Washington
+ST0407,Student407,California
+ST0408,Student408,New York
+ST0409,Student409,Washington
+ST0410,Student410,New York
+ST0411,Student411,Texas
+ST0412,Student412,Texas
+ST0413,Student413,Washington
+ST0414,Student414,New York
+ST0415,Student415,California
+ST0416,Student416,Washington
+ST0417,Student417,Texas
+ST0418,Student418,Texas
+ST0419,Student419,Washington
+ST0420,Student420,New York
+ST0421,Student421,Texas
+ST0422,Student422,New York
+ST0423,Student423,Texas
+ST0424,Student424,Texas
+ST0425,Student425,Florida
+ST0426,Student426,Texas
+ST0427,Student427,California
+ST0428,Student428,Washington
+ST0429,Student429,Washington
+ST0430,Student430,New York
+ST0431,Student431,Texas
+ST0432,Student432,California
+ST0433,Student433,New York
+ST0434,Student434,Florida
+ST0435,Student435,New York
+ST0436,Student436,New York
+ST0437,Student437,Texas
+ST0438,Student438,Florida
+ST0439,Student439,New York
+ST0440,Student440,California
+ST0441,Student441,California
+ST0442,Student442,Washington
+ST0443,Student443,Florida
+ST0444,Student444,Florida
+ST0445,Student445,Washington
+ST0446,Student446,New York
+ST0447,Student447,Florida
+ST0448,Student448,California
+ST0449,Student449,California
+ST0450,Student450,Texas
+ST0451,Student451,Florida
+ST0452,Student452,New York
+ST0453,Student453,Washington
+ST0454,Student454,Washington
+ST0455,Student455,New York
+ST0456,Student456,Texas
+ST0457,Student457,Washington
+ST0458,Student458,Florida
+ST0459,Student459,Texas
+ST0460,Student460,Florida
+ST0461,Student461,California
+ST0462,Student462,Texas
+ST0463,Student463,Washington
+ST0464,Student464,Texas
+ST0465,Student465,Texas
+ST0466,Student466,Texas
+ST0467,Student467,Texas
+ST0468,Student468,Florida
+ST0469,Student469,California
+ST0470,Student470,New York
+ST0471,Student471,Texas
+ST0472,Student472,Washington
+ST0473,Student473,Texas
+ST0474,Student474,Washington
+ST0475,Student475,Florida
+ST0476,Student476,Washington
+ST0477,Student477,New York
+ST0478,Student478,California
+ST0479,Student479,Washington
+ST0480,Student480,Washington
+ST0481,Student481,California
+ST0482,Student482,New York
+ST0483,Student483,Texas
+ST0484,Student484,Washington
+ST0485,Student485,California
+ST0486,Student486,Florida
+ST0487,Student487,California
+ST0488,Student488,Florida
+ST0489,Student489,New York
+ST0490,Student490,Texas
+ST0491,Student491,California
+ST0492,Student492,Washington
+ST0493,Student493,New York
+ST0494,Student494,California
+ST0495,Student495,Washington
+ST0496,Student496,California
+ST0497,Student497,Florida
+ST0498,Student498,California
+ST0499,Student499,California
+ST0500,Student500,California
+ST0501,Student501,New York
+ST0502,Student502,California
+ST0503,Student503,Washington
+ST0504,Student504,Florida
+ST0505,Student505,Florida
+ST0506,Student506,California
+ST0507,Student507,New York
+ST0508,Student508,New York
+ST0509,Student509,Washington
+ST0510,Student510,California
+ST0511,Student511,Florida
+ST0512,Student512,New York
+ST0513,Student513,California
+ST0514,Student514,New York
+ST0515,Student515,New York
+ST0516,Student516,Florida
+ST0517,Student517,Texas
+ST0518,Student518,Washington
+ST0519,Student519,Washington
+ST0520,Student520,Florida
+ST0521,Student521,New York
+ST0522,Student522,California
+ST0523,Student523,New York
+ST0524,Student524,Florida
+ST0525,Student525,Washington
+ST0526,Student526,New York
+ST0527,Student527,Washington
+ST0528,Student528,California
+ST0529,Student529,Washington
+ST0530,Student530,Washington
+ST0531,Student531,Texas
+ST0532,Student532,Texas
+ST0533,Student533,Texas
+ST0534,Student534,Washington
+ST0535,Student535,Florida
+ST0536,Student536,Washington
+ST0537,Student537,Florida
+ST0538,Student538,Florida
+ST0539,Student539,Texas
+ST0540,Student540,New York
+ST0541,Student541,California
+ST0542,Student542,Texas
+ST0543,Student543,Texas
+ST0544,Student544,New York
+ST0545,Student545,California
+ST0546,Student546,Washington
+ST0547,Student547,Washington
+ST0548,Student548,Texas
+ST0549,Student549,California
+ST0550,Student550,Texas
+ST0551,Student551,Florida
+ST0552,Student552,Texas
+ST0553,Student553,Texas
+ST0554,Student554,Washington
+ST0555,Student555,Washington
+ST0556,Student556,Washington
+ST0557,Student557,Florida
+ST0558,Student558,Washington
+ST0559,Student559,California
+ST0560,Student560,New York
+ST0561,Student561,California
+ST0562,Student562,California
+ST0563,Student563,Washington
+ST0564,Student564,New York
+ST0565,Student565,New York
+ST0566,Student566,New York
+ST0567,Student567,Florida
+ST0568,Student568,Washington
+ST0569,Student569,New York
+ST0570,Student570,Florida
+ST0571,Student571,Texas
+ST0572,Student572,Texas
+ST0573,Student573,Florida
+ST0574,Student574,Florida
+ST0575,Student575,Washington
+ST0576,Student576,Washington
+ST0577,Student577,Texas
+ST0578,Student578,New York
+ST0579,Student579,Texas
+ST0580,Student580,New York
+ST0581,Student581,New York
+ST0582,Student582,Washington
+ST0583,Student583,California
+ST0584,Student584,California
+ST0585,Student585,Florida
+ST0586,Student586,Washington
+ST0587,Student587,New York
+ST0588,Student588,California
+ST0589,Student589,New York
+ST0590,Student590,California
+ST0591,Student591,California
+ST0592,Student592,California
+ST0593,Student593,Washington
+ST0594,Student594,Texas
+ST0595,Student595,New York
+ST0596,Student596,Washington
+ST0597,Student597,Washington
+ST0598,Student598,Washington
+ST0599,Student599,Washington
+ST0600,Student600,Washington
+ST0601,Student601,Florida
+ST0602,Student602,New York
+ST0603,Student603,Washington
+ST0604,Student604,New York
+ST0605,Student605,Florida
+ST0606,Student606,Florida
+ST0607,Student607,New York
+ST0608,Student608,California
+ST0609,Student609,Texas
+ST0610,Student610,California
+ST0611,Student611,California
+ST0612,Student612,California
+ST0613,Student613,Washington
+ST0614,Student614,Florida
+ST0615,Student615,California
+ST0616,Student616,Florida
+ST0617,Student617,New York
+ST0618,Student618,Texas
+ST0619,Student619,New York
+ST0620,Student620,New York
+ST0621,Student621,Washington
+ST0622,Student622,Texas
+ST0623,Student623,New York
+ST0624,Student624,New York
+ST0625,Student625,Texas
+ST0626,Student626,Texas
+ST0627,Student627,New York
+ST0628,Student628,Texas
+ST0629,Student629,New York
+ST0630,Student630,New York
+ST0631,Student631,Washington
+ST0632,Student632,California
+ST0633,Student633,New York
+ST0634,Student634,Florida
+ST0635,Student635,California
+ST0636,Student636,California
+ST0637,Student637,California
+ST0638,Student638,Washington
+ST0639,Student639,New York
+ST0640,Student640,Washington
+ST0641,Student641,New York
+ST0642,Student642,Washington
+ST0643,Student643,Washington
+ST0644,Student644,Florida
+ST0645,Student645,Washington
+ST0646,Student646,Texas
+ST0647,Student647,Florida
+ST0648,Student648,Washington
+ST0649,Student649,California
+ST0650,Student650,Texas
+ST0651,Student651,Texas
+ST0652,Student652,Texas
+ST0653,Student653,Florida
+ST0654,Student654,Washington
+ST0655,Student655,Washington
+ST0656,Student656,California
+ST0657,Student657,California
+ST0658,Student658,Texas
+ST0659,Student659,California
+ST0660,Student660,Florida
+ST0661,Student661,Washington
+ST0662,Student662,Texas
+ST0663,Student663,California
+ST0664,Student664,Florida
+ST0665,Student665,Florida
+ST0666,Student666,California
+ST0667,Student667,Washington
+ST0668,Student668,California
+ST0669,Student669,Texas
+ST0670,Student670,California
+ST0671,Student671,Florida
+ST0672,Student672,California
+ST0673,Student673,Washington
+ST0674,Student674,New York
+ST0675,Student675,California
+ST0676,Student676,Washington
+ST0677,Student677,Washington
+ST0678,Student678,Florida
+ST0679,Student679,Washington
+ST0680,Student680,Washington
+ST0681,Student681,Washington
+ST0682,Student682,Washington
+ST0683,Student683,Texas
+ST0684,Student684,Texas
+ST0685,Student685,Florida
+ST0686,Student686,California
+ST0687,Student687,Washington
+ST0688,Student688,California
+ST0689,Student689,California
+ST0690,Student690,Florida
+ST0691,Student691,Washington
+ST0692,Student692,Washington
+ST0693,Student693,New York
+ST0694,Student694,California
+ST0695,Student695,California
+ST0696,Student696,Texas
+ST0697,Student697,New York
+ST0698,Student698,Texas
+ST0699,Student699,Texas
+ST0700,Student700,Texas
+ST0701,Student701,Florida
+ST0702,Student702,Florida
+ST0703,Student703,Texas
+ST0704,Student704,New York
+ST0705,Student705,California
+ST0706,Student706,New York
+ST0707,Student707,Washington
+ST0708,Student708,Florida
+ST0709,Student709,California
+ST0710,Student710,California
+ST0711,Student711,Washington
+ST0712,Student712,Washington
+ST0713,Student713,Texas
+ST0714,Student714,Florida
+ST0715,Student715,Florida
+ST0716,Student716,New York
+ST0717,Student717,Texas
+ST0718,Student718,Texas
+ST0719,Student719,Texas
+ST0720,Student720,Texas
+ST0721,Student721,Florida
+ST0722,Student722,Florida
+ST0723,Student723,Texas
+ST0724,Student724,New York
+ST0725,Student725,California
+ST0726,Student726,California
+ST0727,Student727,New York
+ST0728,Student728,Texas
+ST0729,Student729,Florida
+ST0730,Student730,California
+ST0731,Student731,Washington
+ST0732,Student732,Washington
+ST0733,Student733,New York
+ST0734,Student734,Texas
+ST0735,Student735,California
+ST0736,Student736,Texas
+ST0737,Student737,California
+ST0738,Student738,New York
+ST0739,Student739,New York
+ST0740,Student740,Washington
+ST0741,Student741,Texas
+ST0742,Student742,Washington
+ST0743,Student743,Texas
+ST0744,Student744,Washington
+ST0745,Student745,Florida
+ST0746,Student746,Florida
+ST0747,Student747,Florida
+ST0748,Student748,Florida
+ST0749,Student749,California
+ST0750,Student750,Florida
+ST0751,Student751,New York
+ST0752,Student752,New York
+ST0753,Student753,California
+ST0754,Student754,Florida
+ST0755,Student755,Florida
+ST0756,Student756,Florida
+ST0757,Student757,Washington
+ST0758,Student758,Texas
+ST0759,Student759,Washington
+ST0760,Student760,Texas
+ST0761,Student761,Florida
+ST0762,Student762,Florida
+ST0763,Student763,Washington
+ST0764,Student764,Washington
+ST0765,Student765,Texas
+ST0766,Student766,New York
+ST0767,Student767,Texas
+ST0768,Student768,Washington
+ST0769,Student769,Washington
+ST0770,Student770,California
+ST0771,Student771,Washington
+ST0772,Student772,California
+ST0773,Student773,New York
+ST0774,Student774,Texas
+ST0775,Student775,Texas
+ST0776,Student776,California
+ST0777,Student777,Texas
+ST0778,Student778,Washington
+ST0779,Student779,Florida
+ST0780,Student780,California
+ST0781,Student781,Texas
+ST0782,Student782,California
+ST0783,Student783,California
+ST0784,Student784,Florida
+ST0785,Student785,Washington
+ST0786,Student786,California
+ST0787,Student787,Texas
+ST0788,Student788,New York
+ST0789,Student789,California
+ST0790,Student790,California
+ST0791,Student791,Florida
+ST0792,Student792,Washington
+ST0793,Student793,New York
+ST0794,Student794,Texas
+ST0795,Student795,New York
+ST0796,Student796,Texas
+ST0797,Student797,Washington
+ST0798,Student798,Texas
+ST0799,Student799,Florida
+ST0800,Student800,Florida
+ST0801,Student801,Florida
+ST0802,Student802,Florida
+ST0803,Student803,New York
+ST0804,Student804,Washington
+ST0805,Student805,Texas
+ST0806,Student806,Texas
+ST0807,Student807,Florida
+ST0808,Student808,Florida
+ST0809,Student809,California
+ST0810,Student810,Washington
+ST0811,Student811,New York
+ST0812,Student812,Texas
+ST0813,Student813,California
+ST0814,Student814,California
+ST0815,Student815,Texas
+ST0816,Student816,New York
+ST0817,Student817,California
+ST0818,Student818,California
+ST0819,Student819,Washington
+ST0820,Student820,New York
+ST0821,Student821,California
+ST0822,Student822,New York
+ST0823,Student823,Texas
+ST0824,Student824,Florida
+ST0825,Student825,California
+ST0826,Student826,Washington
+ST0827,Student827,Texas
+ST0828,Student828,New York
+ST0829,Student829,Texas
+ST0830,Student830,California
+ST0831,Student831,New York
+ST0832,Student832,Florida
+ST0833,Student833,Texas
+ST0834,Student834,California
+ST0835,Student835,Washington
+ST0836,Student836,New York
+ST0837,Student837,Texas
+ST0838,Student838,Texas
+ST0839,Student839,Florida
+ST0840,Student840,Florida
+ST0841,Student841,Washington
+ST0842,Student842,Washington
+ST0843,Student843,California
+ST0844,Student844,California
+ST0845,Student845,Washington
+ST0846,Student846,Washington
+ST0847,Student847,New York
+ST0848,Student848,Florida
+ST0849,Student849,California
+ST0850,Student850,Florida
+ST0851,Student851,Florida
+ST0852,Student852,Washington
+ST0853,Student853,New York
+ST0854,Student854,Texas
+ST0855,Student855,New York
+ST0856,Student856,New York
+ST0857,Student857,Florida
+ST0858,Student858,New York
+ST0859,Student859,California
+ST0860,Student860,Florida
+ST0861,Student861,California
+ST0862,Student862,Texas
+ST0863,Student863,Florida
+ST0864,Student864,Texas
+ST0865,Student865,Florida
+ST0866,Student866,Washington
+ST0867,Student867,New York
+ST0868,Student868,Washington
+ST0869,Student869,Texas
+ST0870,Student870,New York
+ST0871,Student871,Florida
+ST0872,Student872,New York
+ST0873,Student873,California
+ST0874,Student874,New York
+ST0875,Student875,California
+ST0876,Student876,New York
+ST0877,Student877,California
+ST0878,Student878,Texas
+ST0879,Student879,Washington
+ST0880,Student880,Florida
+ST0881,Student881,New York
+ST0882,Student882,Washington
+ST0883,Student883,Florida
+ST0884,Student884,Florida
+ST0885,Student885,California
+ST0886,Student886,Texas
+ST0887,Student887,Texas
+ST0888,Student888,Washington
+ST0889,Student889,Texas
+ST0890,Student890,New York
+ST0891,Student891,Texas
+ST0892,Student892,Washington
+ST0893,Student893,Texas
+ST0894,Student894,New York
+ST0895,Student895,California
+ST0896,Student896,Washington
+ST0897,Student897,California
+ST0898,Student898,California
+ST0899,Student899,California
+ST0900,Student900,Florida
+ST0901,Student901,Florida
+ST0902,Student902,California
+ST0903,Student903,Washington
+ST0904,Student904,New York
+ST0905,Student905,New York
+ST0906,Student906,Texas
+ST0907,Student907,Washington
+ST0908,Student908,Florida
+ST0909,Student909,California
+ST0910,Student910,Texas
+ST0911,Student911,New York
+ST0912,Student912,Florida
+ST0913,Student913,Florida
+ST0914,Student914,California
+ST0915,Student915,New York
+ST0916,Student916,Washington
+ST0917,Student917,Florida
+ST0918,Student918,California
+ST0919,Student919,Washington
+ST0920,Student920,New York
+ST0921,Student921,Florida
+ST0922,Student922,Washington
+ST0923,Student923,Washington
+ST0924,Student924,Washington
+ST0925,Student925,Florida
+ST0926,Student926,Florida
+ST0927,Student927,Texas
+ST0928,Student928,New York
+ST0929,Student929,California
+ST0930,Student930,Washington
+ST0931,Student931,Texas
+ST0932,Student932,California
+ST0933,Student933,Texas
+ST0934,Student934,Florida
+ST0935,Student935,Washington
+ST0936,Student936,California
+ST0937,Student937,California
+ST0938,Student938,California
+ST0939,Student939,California
+ST0940,Student940,California
+ST0941,Student941,Texas
+ST0942,Student942,Washington
+ST0943,Student943,Florida
+ST0944,Student944,Florida
+ST0945,Student945,Florida
+ST0946,Student946,Florida
+ST0947,Student947,Texas
+ST0948,Student948,New York
+ST0949,Student949,Washington
+ST0950,Student950,California
+ST0951,Student951,New York
+ST0952,Student952,Florida
+ST0953,Student953,New York
+ST0954,Student954,Washington
+ST0955,Student955,California
+ST0956,Student956,California
+ST0957,Student957,Washington
+ST0958,Student958,Washington
+ST0959,Student959,Florida
+ST0960,Student960,California
+ST0961,Student961,New York
+ST0962,Student962,Texas
+ST0963,Student963,Texas
+ST0964,Student964,Washington
+ST0965,Student965,Florida
+ST0966,Student966,Texas
+ST0967,Student967,California
+ST0968,Student968,Washington
+ST0969,Student969,New York
+ST0970,Student970,Washington
+ST0971,Student971,New York
+ST0972,Student972,Washington
+ST0973,Student973,Washington
+ST0974,Student974,Washington
+ST0975,Student975,New York
+ST0976,Student976,New York
+ST0977,Student977,Washington
+ST0978,Student978,Texas
+ST0979,Student979,Florida
+ST0980,Student980,Florida
+ST0981,Student981,Florida
+ST0982,Student982,New York
+ST0983,Student983,New York
+ST0984,Student984,Texas
+ST0985,Student985,Florida
+ST0986,Student986,Florida
+ST0987,Student987,Washington
+ST0988,Student988,New York
+ST0989,Student989,Florida
+ST0990,Student990,Texas
+ST0991,Student991,Texas
+ST0992,Student992,Florida
+ST0993,Student993,New York
+ST0994,Student994,Texas
+ST0995,Student995,Washington
+ST0996,Student996,Texas
+ST0997,Student997,California
+ST0998,Student998,California
+ST0999,Student999,New York
+ST1000,Student1000,Florida
